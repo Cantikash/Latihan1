@@ -1,0 +1,166 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Data Pengunjung</title>
+		<style>
+		
+		.navbar {
+		background-color: pink;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 10px 25px;
+	}
+	.logo {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+	.logo img {
+		width: 40px;
+	}
+	.text {
+		display: flex;
+		felx-direction: column;
+		line-height: 1.1;
+	}
+	.judul {
+		font-weight: bold;
+		font-size: 18px;
+	}
+	.subjudul {
+		font-size: 14px;
+		color: grey;
+	}
+	.menu {
+		list-style: none;
+		display: flex;
+		gap: 20px;
+	}
+	.menu a {
+		color: black;
+		text-decoration: none;
+	}
+	.menu a:hover {
+		color: blue;
+	}
+	.menu li a {
+	color: #ddd;
+	text-decoration: none;
+	font-size: 16px;
+	transition: 0.3s;
+
+	background-color: white; 
+	color: #007bff;
+	padding: 10px 20px;
+	text-decoration:none;
+	font-weight: bold;
+	border-radius: 5px;
+	}
+	
+	.menu li a:hover {
+		background-color: violet;
+		color: white;
+		}
+		
+			.card {
+				width: 150px;
+				border: 1px solid brown;
+				border-radius: 10px;
+				box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+				overflow: hidden;
+				text-align: center;
+				margin: 5px;
+			}
+			
+			.card-img {
+				width: 100%;
+				height: 100px;
+				object-fit: cover;
+			}
+				
+			.card-title {
+				font-size:  18px;
+				margin: 10px 0 5px:
+			}
+			
+			.card-subtitle {
+				font-size: 10px;
+				margin: 10px 0 5px:
+				color: #555;
+			}
+			
+			#card-btn {
+			background-color: pink; 
+			color: white;
+			padding: 10px 15px;
+			cursor: pointer;
+			margin: 10px 0 15px;
+			border-radius: 5px;
+			}
+			
+			#card-btn: hover {
+				background-color: grey;
+				color: black;
+			}
+			
+			.container {
+				display: flex;
+				flex-wrap: warap;
+				gap: 20px;
+			
+				
+			justify-content: center;
+			padding-top: 30px;
+			}
+
+		</style>
+	</head>
+		<body>
+		
+		<nav class="navbar">
+		<div class="logo">
+			<img src="wikrama-logo.png"> <br>
+		</div>
+		<ul class="menu">
+			<li><a href="#">Beranda</a></li>
+			<li><a href="#">Profil</a></li>
+			<li><a href="#">Alamat</a></li>
+			<li><a href="Latihan baru.html">Buku Tamu</a></li>
+		</ul>
+	</nav>
+	
+		<center> Daftar Kunjungan </center>
+		<div class="container">
+			<div class="card">
+				
+					<img  class="card-img" src="assets/img/foto gemoy.jpeg">
+						<h3>Cantika</h3>
+							<p class="card-subtitle">@cantikashh</p>
+							<button id= "card-btn">Lihat Profile</button>
+				</div>
+				
+				<div class="card">
+				
+					<img  class="card-img" src="assets/img/foto gemoy.jpeg">
+						<h3>Cantika</h3>
+							<p class="card-subtitle">@cantikashh</p>
+							<button id= "card-btn">Lihat Profile</button>
+				</div>
+				
+				<div class="card">
+				
+					<img  class="card-img" src="assets/img/foto gemoy.jpeg">
+						<h3>Cantika</h3>
+							<p class="card-subtitle">@cantikashh</p>
+							<button id= "card-btn">Lihat Profile</button>
+				</div>
+		
+		
+				</div>
+		</body>
+</html>
